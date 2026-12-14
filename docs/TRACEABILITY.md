@@ -67,7 +67,7 @@
 | 4 — External API or AI failure | `app.js:scenario`, `apiDown` | Browser trace | Partial | UI flag, not an actual dependency failure. |
 | 4 — No further communication | Opt-out branch and `agent-core.js:isOptOut` | Direct, indirect English, Spanish, and reload traces | Partial | Tested phrases suppress this browser lead; language coverage and cross-channel enforcement are absent. |
 | 5 — Live functional deployed application | `index.html`, `styles.css`, `app.js` | Static files load in headless Chrome at local URL | Partial | No public deployment or production services. |
-| 5 — Source code with meaningful commit history | Git history | `git log -2 --oneline` | Done | Two local commits exist; they are not pushed to a remote. |
+| 5 — Source code with meaningful commit history | Git history | `git log -3 --oneline` | Done | Three local commits exist; they are not pushed to a remote. |
 | 5 — Business/solution documentation | `README.md` | File review | Partial | Design assumptions are documented; no validated discovery. |
 | 5 — System architecture | `README.md` diagram | File review | Partial | Proposed architecture only; no backend. |
 | 5 — Model selection/benchmarking results | `README.md` proposal | File review | Missing | No model integrated or benchmark run. |
