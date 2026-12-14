@@ -34,4 +34,4 @@ The detailed requirement-by-requirement table is [`TRACEABILITY.md`](TRACEABILIT
 
 ## Not completed and why
 
-No live-model evaluation or two-model benchmark was possible because there is no model client, API key, or model integration. No public deployment can be verified because there is no host/domain/deployment credential. No automatic follow-up, CRM/calendar, or report delivery exists in this project to exercise. The empty read-only `.git` mount was initialized after approval; three local commits now exist, but no remote is configured. These gaps are explicit; they are not represented as passing work.
+No live-model evaluation or two-model benchmark was possible because there is no model client, API key, or model integration. No public deployment can be verified because there is no host/domain/deployment credential. No automatic follow-up, CRM/calendar, or report delivery exists in this project to exercise. The empty read-only `.git` mount was initialized after approval; local commits now exist, but no remote is configured. These gaps are explicit; they are not represented as passing work.
