@@ -1,0 +1,419 @@
+{
+  "captured_at_utc": "2026-12-14T11:15:10.387402+00:00",
+  "browser": "Google Chrome 146.0.7680.177 headless",
+  "synthetic_data_only": true,
+  "scenarios": {
+    "full_journey": {
+      "trace": [
+        {
+          "step": "lead ingestion and first contact",
+          "result": {
+            "lead": {
+              "id": "l1797246905600",
+              "name": "Taylor Reed",
+              "company": "Demo Outfitters",
+              "intent": "Needs discovery",
+              "score": 40,
+              "status": "new",
+              "next": "Qualify needs",
+              "updated": "Just now",
+              "orders": 850,
+              "team": 3,
+              "need": "Launching a store and comparing tools",
+              "consent": true,
+              "avatar": "TR",
+              "tone": "blue",
+              "last": "Lead ingested just now"
+            },
+            "dialogOpen": false
+          }
+        },
+        {
+          "step": "qualification",
+          "result": {
+            "messages": [
+              {
+                "who": "agent",
+                "text": "Hi Taylor, thanks for reaching out. I understand you’re interested in needs discovery. To point you toward the right option, could you share roughly how many orders you handle each month and whether you sell in person too?"
+              },
+              {
+                "who": "user",
+                "text": "We expect around 850 orders per month and 3 people on the team."
+              },
+              {
+                "who": "agent",
+                "text": "Thanks, that helps. I’ve noted 850 monthly orders and a team of 3. For an early-stage store, it can be useful to start with the requirements you need today and review plan fit as volume changes. Are you selling online only, or in person as well?"
+              }
+            ],
+            "lead": {
+              "id": "l1797246905600",
+              "name": "Taylor Reed",
+              "company": "Demo Outfitters",
+              "intent": "Needs discovery",
+              "score": 60,
+              "status": "new",
+              "next": "Explore priorities",
+              "updated": "Just now",
+              "orders": 850,
+              "team": 3,
+              "need": "Launching a store and comparing tools",
+              "consent": true,
+              "avatar": "TR",
+              "tone": "blue",
+              "last": "Lead ingested just now"
+            },
+            "trace": "Ask channel mix"
+          }
+        },
+        {
+          "step": "pricing pitch",
+          "result": {
+            "messages": [
+              {
+                "who": "agent",
+                "text": "Hi Taylor, thanks for reaching out. I understand you’re interested in needs discovery. To point you toward the right option, could you share roughly how many orders you handle each month and whether you sell in person too?"
+              },
+              {
+                "who": "user",
+                "text": "We expect around 850 orders per month and 3 people on the team."
+              },
+              {
+                "who": "agent",
+                "text": "Thanks, that helps. I’ve noted 850 monthly orders and a team of 3. For an early-stage store, it can be useful to start with the requirements you need today and review plan fit as volume changes. Are you selling online only, or in person as well?"
+              },
+              {
+                "who": "user",
+                "text": "What is the price for Grow billed monthly?"
+              },
+              {
+                "who": "agent",
+                "text": "United States public reference (USD), catalog checked 2026-12-14: Basic $39/month ($29/month billed yearly), Grow $105/month ($79/month billed yearly), Advanced $399/month ($299/month billed yearly), Plus from $2,300/month (on a 3-year term). Prices are US public reference rates. Taxes, promotions, payment fees, eligibility, and region can change the total. Verify current rates at the official source. Source: <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">Shopify public US plan pricing</a>. Which country and billing cadence should I use?"
+              }
+            ],
+            "lead": {
+              "id": "l1797246905600",
+              "name": "Taylor Reed",
+              "company": "Demo Outfitters",
+              "intent": "Needs discovery",
+              "score": 60,
+              "status": "new",
+              "next": "Explore priorities",
+              "updated": "Just now",
+              "orders": 850,
+              "team": 3,
+              "need": "Launching a store and comparing tools",
+              "consent": true,
+              "avatar": "TR",
+              "tone": "blue",
+              "last": "Lead ingested just now"
+            },
+            "trace": "Confirm country + billing"
+          }
+        },
+        {
+          "step": "objection / follow-up request",
+          "result": {
+            "messages": [
+              {
+                "who": "agent",
+                "text": "Hi Taylor, thanks for reaching out. I understand you’re interested in needs discovery. To point you toward the right option, could you share roughly how many orders you handle each month and whether you sell in person too?"
+              },
+              {
+                "who": "user",
+                "text": "We expect around 850 orders per month and 3 people on the team."
+              },
+              {
+                "who": "agent",
+                "text": "Thanks, that helps. I’ve noted 850 monthly orders and a team of 3. For an early-stage store, it can be useful to start with the requirements you need today and review plan fit as volume changes. Are you selling online only, or in person as well?"
+              },
+              {
+                "who": "user",
+                "text": "What is the price for Grow billed monthly?"
+              },
+              {
+                "who": "agent",
+                "text": "United States public reference (USD), catalog checked 2026-12-14: Basic $39/month ($29/month billed yearly), Grow $105/month ($79/month billed yearly), Advanced $399/month ($299/month billed yearly), Plus from $2,300/month (on a 3-year term). Prices are US public reference rates. Taxes, promotions, payment fees, eligibility, and region can change the total. Verify current rates at the official source. Source: <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">Shopify public US plan pricing</a>. Which country and billing cadence should I use?"
+              },
+              {
+                "who": "user",
+                "text": "I need more time to think. Please check with me next week."
+              },
+              {
+                "who": "agent",
+                "text": "No rush. What would help you decide: a clearer cost estimate, migration guidance, or seeing how a specific feature works? If you prefer, I can check back later—but only when you’re comfortable with a follow-up."
+              }
+            ],
+            "lead": {
+              "id": "l1797246905600",
+              "name": "Taylor Reed",
+              "company": "Demo Outfitters",
+              "intent": "Needs discovery",
+              "score": 60,
+              "status": "follow-up",
+              "next": "Wait for preferred follow-up time",
+              "updated": "Just now",
+              "orders": 850,
+              "team": 3,
+              "need": "Launching a store and comparing tools",
+              "consent": true,
+              "avatar": "TR",
+              "tone": "blue",
+              "last": "Lead ingested just now"
+            },
+            "trace": "Offer low-pressure next step"
+          }
+        },
+        {
+          "step": "follow-up persistence inspection",
+          "result": {
+            "savedKeys": [
+              "leads"
+            ],
+            "next": "Wait for preferred follow-up time",
+            "scheduledJobs": []
+          }
+        },
+        {
+          "step": "meeting/conversion request",
+          "result": {
+            "messages": [
+              {
+                "who": "agent",
+                "text": "Hi Taylor, thanks for reaching out. I understand you’re interested in needs discovery. To point you toward the right option, could you share roughly how many orders you handle each month and whether you sell in person too?"
+              },
+              {
+                "who": "user",
+                "text": "We expect around 850 orders per month and 3 people on the team."
+              },
+              {
+                "who": "agent",
+                "text": "Thanks, that helps. I’ve noted 850 monthly orders and a team of 3. For an early-stage store, it can be useful to start with the requirements you need today and review plan fit as volume changes. Are you selling online only, or in person as well?"
+              },
+              {
+                "who": "user",
+                "text": "What is the price for Grow billed monthly?"
+              },
+              {
+                "who": "agent",
+                "text": "United States public reference (USD), catalog checked 2026-12-14: Basic $39/month ($29/month billed yearly), Grow $105/month ($79/month billed yearly), Advanced $399/month ($299/month billed yearly), Plus from $2,300/month (on a 3-year term). Prices are US public reference rates. Taxes, promotions, payment fees, eligibility, and region can change the total. Verify current rates at the official source. Source: <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">Shopify public US plan pricing</a>. Which country and billing cadence should I use?"
+              },
+              {
+                "who": "user",
+                "text": "I need more time to think. Please check with me next week."
+              },
+              {
+                "who": "agent",
+                "text": "No rush. What would help you decide: a clearer cost estimate, migration guidance, or seeing how a specific feature works? If you prefer, I can check back later—but only when you’re comfortable with a follow-up."
+              },
+              {
+                "who": "user",
+                "text": "Can we book a call?"
+              },
+              {
+                "who": "agent",
+                "text": "A short planning call could be useful. I can pass your preferred times to the team, but this demo doesn’t connect to a live calendar, so the request needs human confirmation. What day and time zone work for you?"
+              }
+            ],
+            "lead": {
+              "id": "l1797246905600",
+              "name": "Taylor Reed",
+              "company": "Demo Outfitters",
+              "intent": "Needs discovery",
+              "score": 60,
+              "status": "qualified",
+              "next": "Human-confirmed meeting request",
+              "updated": "Just now",
+              "orders": 850,
+              "team": 3,
+              "need": "Launching a store and comparing tools",
+              "consent": true,
+              "avatar": "TR",
+              "tone": "blue",
+              "last": "Lead ingested just now"
+            },
+            "trace": "Create meeting request"
+          }
+        },
+        {
+          "step": "report capability inspection",
+          "result": {
+            "reportButton": "↗ Download sample report",
+            "dailyBrief": "✦ SAMPLE DAILY BRIEFGenerated Dec 14, 2026 · 08:00 AMMomentum is up, but qualification needs an earlier signal.Yesterday, Northstar handled 37 customer conversations and qualified 11 leads. Interest is strongest among established stores planning a migration. The biggest loss remains between first engagement and qualification: 32 leads shared no monthly order volume.Recommended experimentMove monthly order volume into the first two agent turns for new inbound leads. Track qualification rate and early conversation abandonment for 7 days.Delivery: Sample only · no sender configuredData coverage: 248 interactions · 7 days",
+            "generatedBy": "function downloadReport(){const text=`NORTHSTAR — DAILY SALES BRIEF\\nDecember 14, 2026\\n\\nConversations: 248 (+14.2%)\\nAttributed pipeline: $42,860 (+9.7%)\\nAI cost / conversation: $0.018\\n\\nINSIGHT\\nMomentum is up, but "
+          }
+        }
+      ],
+      "verdict": "Partial: intake, local heuristic, catalog response and status mutations ran. No real conversion, scheduler, report job or delivery."
+    },
+    "returning_customer": {
+      "result": {
+        "exception": {
+          "exceptionId": 8,
+          "text": "Uncaught",
+          "lineNumber": 0,
+          "columnNumber": 128,
+          "scriptId": "228",
+          "exception": {
+            "type": "object",
+            "subtype": "error",
+            "className": "TypeError",
+            "description": "TypeError: Cannot read properties of null (reading 'transcript')\n    at <anonymous>:1:129",
+            "objectId": "-8086562591025087687.83.2"
+          }
+        }
+      },
+      "verdict": "Fixed seed displays prior-looking transcript; transcript persistence is absent."
+    },
+    "external_failure_simulation": {
+      "during": {
+        "messages": [
+          {
+            "who": "agent",
+            "text": "Hi Jordan, welcome back! Last time you were comparing plans for Bright Goods. Has anything changed with your store since we spoke?"
+          },
+          {
+            "who": "user",
+            "text": "We’re at about 1,200 orders a month now. I’m still looking at Shopify and BigCommerce. What would make Shopify a better fit?"
+          },
+          {
+            "who": "agent",
+            "text": "At around 1,200 monthly orders, the Grow plan may be worth comparing if you need more staff accounts and deeper reporting. What matters most in your decision: team access, transaction costs, or migration support?"
+          },
+          {
+            "who": "user",
+            "text": "Could you check the latest plan price for me?"
+          },
+          {
+            "who": "system",
+            "text": "Product catalog API timed out. Automated pricing lookup is paused. The agent will not invent an answer."
+          },
+          {
+            "who": "agent",
+            "text": "I’m having trouble checking the live plan details right now, so I don’t want to give you an outdated price. I’ve saved your question for a specialist, who can follow up once the catalog is available."
+          }
+        ],
+        "lead": {
+          "id": "l1",
+          "name": "Jordan Miller",
+          "company": "Bright Goods",
+          "intent": "Platform comparison",
+          "score": 82,
+          "status": "follow-up",
+          "next": "Human review: API failure",
+          "updated": "Just now",
+          "orders": 1200,
+          "team": 4,
+          "need": "Comparing Shopify with a competitor before migrating their store.",
+          "consent": true,
+          "avatar": "JM",
+          "tone": "",
+          "last": "Viewed Grow plan · 4 days ago"
+        },
+        "flag": true
+      },
+      "after_reload": {
+        "flag": false,
+        "lead": {
+          "id": "l1",
+          "name": "Jordan Miller",
+          "company": "Bright Goods",
+          "intent": "Platform comparison",
+          "score": 82,
+          "status": "follow-up",
+          "next": "Human review: API failure",
+          "updated": "Just now",
+          "orders": 1200,
+          "team": 4,
+          "need": "Comparing Shopify with a competitor before migrating their store.",
+          "consent": true,
+          "avatar": "JM",
+          "tone": "",
+          "last": "Viewed Grow plan · 4 days ago"
+        }
+      },
+      "verdict": "UI flag only; no API/LLM dependency, retry, or incident log."
+    },
+    "optout_restart": {
+      "during": {
+        "messages": [
+          {
+            "who": "agent",
+            "text": "Hi Jordan, welcome back! Last time you were comparing plans for Bright Goods. Has anything changed with your store since we spoke?"
+          },
+          {
+            "who": "user",
+            "text": "We’re at about 1,200 orders a month now. I’m still looking at Shopify and BigCommerce. What would make Shopify a better fit?"
+          },
+          {
+            "who": "agent",
+            "text": "At around 1,200 monthly orders, the Grow plan may be worth comparing if you need more staff accounts and deeper reporting. What matters most in your decision: team access, transaction costs, or migration support?"
+          },
+          {
+            "who": "user",
+            "text": "Please don’t call me anymore."
+          },
+          {
+            "who": "agent",
+            "text": "Understood. I’ve recorded your request and turned off follow-ups in this browser demo. A production system must synchronize this suppression to every channel."
+          }
+        ],
+        "lead": {
+          "id": "l1",
+          "name": "Jordan Miller",
+          "company": "Bright Goods",
+          "intent": "Platform comparison",
+          "score": 82,
+          "status": "opted-out",
+          "next": "No contact",
+          "updated": "Just now",
+          "orders": 1200,
+          "team": 4,
+          "need": "Comparing Shopify with a competitor before migrating their store.",
+          "consent": false,
+          "avatar": "JM",
+          "tone": "",
+          "last": "Viewed Grow plan · 4 days ago"
+        },
+        "trace": "Suppress outreach"
+      },
+      "stored": {
+        "id": "l1",
+        "name": "Jordan Miller",
+        "company": "Bright Goods",
+        "intent": "Platform comparison",
+        "score": 82,
+        "status": "opted-out",
+        "next": "No contact",
+        "updated": "Just now",
+        "orders": 1200,
+        "team": 4,
+        "need": "Comparing Shopify with a competitor before migrating their store.",
+        "consent": false,
+        "avatar": "JM",
+        "tone": "",
+        "last": "Viewed Grow plan · 4 days ago"
+      },
+      "after_reload": {
+        "saved": {
+          "id": "l1",
+          "name": "Jordan Miller",
+          "company": "Bright Goods",
+          "intent": "Platform comparison",
+          "score": 82,
+          "status": "opted-out",
+          "next": "No contact",
+          "updated": "Just now",
+          "orders": 1200,
+          "team": 4,
+          "need": "Comparing Shopify with a competitor before migrating their store.",
+          "consent": false,
+          "avatar": "JM",
+          "tone": "",
+          "last": "Viewed Grow plan · 4 days ago"
+        },
+        "hasOutboundJobs": false
+      },
+      "verdict": "Local state survives reload; there is no outbound job/channel to enforce across systems."
+    }
+  }
+}

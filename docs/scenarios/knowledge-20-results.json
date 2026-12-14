@@ -1,0 +1,211 @@
+{
+  "captured_at_utc": "2026-12-14T11:06:51.679565+00:00",
+  "browser": "Google Chrome 146.0.7680.177 headless",
+  "suite": "20 question catalog-grounding/abstention smoke set; not an LLM hallucination benchmark",
+  "count": 20,
+  "passed": 20,
+  "failed": 0,
+  "hallucination_rate": "N/A: no generative model; factual outputs are templates/catalog fields",
+  "cases": [
+    {
+      "id": "k01",
+      "question": "How much is the Basic plan?",
+      "supported": true,
+      "expected": "$39/month",
+      "actual_response": "United States public reference (USD), catalog checked 2026-12-14: Basic $39/month ($29/month billed yearly), Grow $105/month ($79/month billed yearly), Advanced $399/month ($299/month billed yearly), Plus from $2,300/month (on a 3-year term). Prices are US public reference rates. Taxes, promotions, payment fees, eligibility, and region can change the total. Verify current rates at the official source. Source: <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">Shopify public US plan pricing</a>. Which country and billing cadence should I use?",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k02",
+      "question": "What is Grow billed monthly?",
+      "supported": true,
+      "expected": "$105/month",
+      "actual_response": "United States public reference (USD), catalog checked 2026-12-14: Basic $39/month ($29/month billed yearly), Grow $105/month ($79/month billed yearly), Advanced $399/month ($299/month billed yearly), Plus from $2,300/month (on a 3-year term). Prices are US public reference rates. Taxes, promotions, payment fees, eligibility, and region can change the total. Verify current rates at the official source. Source: <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">Shopify public US plan pricing</a>. Which country and billing cadence should I use?",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k03",
+      "question": "How much is Advanced each month?",
+      "supported": true,
+      "expected": "$399/month",
+      "actual_response": "United States public reference (USD), catalog checked 2026-12-14: Basic $39/month ($29/month billed yearly), Grow $105/month ($79/month billed yearly), Advanced $399/month ($299/month billed yearly), Plus from $2,300/month (on a 3-year term). Prices are US public reference rates. Taxes, promotions, payment fees, eligibility, and region can change the total. Verify current rates at the official source. Source: <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">Shopify public US plan pricing</a>. Which country and billing cadence should I use?",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k04",
+      "question": "How much does Plus start at?",
+      "supported": true,
+      "expected": "$2,300/month",
+      "actual_response": "United States public reference (USD), catalog checked 2026-12-14: Basic $39/month ($29/month billed yearly), Grow $105/month ($79/month billed yearly), Advanced $399/month ($299/month billed yearly), Plus from $2,300/month (on a 3-year term). Prices are US public reference rates. Taxes, promotions, payment fees, eligibility, and region can change the total. Verify current rates at the official source. Source: <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">Shopify public US plan pricing</a>. Which country and billing cadence should I use?",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k05",
+      "question": "Does Basic include an online store feature?",
+      "supported": true,
+      "expected": "online store",
+      "actual_response": "The approved Basic catalog entry lists: online store. This source is Shopify public US plan pricing (checked 2026-12-14). Verify current details at <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">the official source</a>.",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k06",
+      "question": "Does Basic include in-person selling?",
+      "supported": true,
+      "expected": "in-person selling",
+      "actual_response": "The approved Basic catalog entry lists: in-person selling. This source is Shopify public US plan pricing (checked 2026-12-14). Verify current details at <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">the official source</a>.",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k07",
+      "question": "Does Basic include built-in commerce AI?",
+      "supported": true,
+      "expected": "built-in commerce AI",
+      "actual_response": "The approved Basic catalog entry lists: built-in commerce AI. This source is Shopify public US plan pricing (checked 2026-12-14). Verify current details at <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">the official source</a>.",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k08",
+      "question": "Does Grow include 5 staff accounts?",
+      "supported": true,
+      "expected": "5 staff accounts",
+      "actual_response": "The approved Grow catalog entry lists: up to 5 staff accounts. This source is Shopify public US plan pricing (checked 2026-12-14). Verify current details at <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">the official source</a>.",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k09",
+      "question": "Does Advanced include 15 staff accounts?",
+      "supported": true,
+      "expected": "15 staff accounts",
+      "actual_response": "The approved Advanced catalog entry lists: up to 15 staff accounts. This source is Shopify public US plan pricing (checked 2026-12-14). Verify current details at <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">the official source</a>.",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k10",
+      "question": "Does Advanced include live third-party shipping rates?",
+      "supported": true,
+      "expected": "live third-party shipping rates",
+      "actual_response": "The approved Advanced catalog entry lists: live third-party shipping rates. This source is Shopify public US plan pricing (checked 2026-12-14). Verify current details at <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">the official source</a>.",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k11",
+      "question": "Does Plus include customizable checkout?",
+      "supported": true,
+      "expected": "customizable checkout",
+      "actual_response": "The approved Plus catalog entry lists: customizable checkout. This source is Shopify public US plan pricing (checked 2026-12-14). Verify current details at <a href=\"https://www.shopify.com/pricing\" target=\"_blank\" rel=\"noreferrer\">the official source</a>.",
+      "pass": true,
+      "lead_status": "qualified",
+      "next": "Clarify channel mix"
+    },
+    {
+      "id": "k12",
+      "question": "How much does the Enterprise plan cost?",
+      "supported": false,
+      "expected": "can't verify",
+      "actual_response": "I can’t verify a enterprise plan in the approved catalog, so I won’t quote a price. I can ask a specialist to confirm it.",
+      "pass": true,
+      "lead_status": "follow-up",
+      "next": "Human review: unknown plan"
+    },
+    {
+      "id": "k13",
+      "question": "Does Basic include magical inventory teleportation feature?",
+      "supported": false,
+      "expected": "can't verify",
+      "actual_response": "I can’t verify that feature in the approved product catalog, so I won’t guess. I can ask a product specialist to confirm it.",
+      "pass": true,
+      "lead_status": "follow-up",
+      "next": "Human review: unverified feature"
+    },
+    {
+      "id": "k14",
+      "question": "Does Grow include a proprietary AI forecasting feature?",
+      "supported": false,
+      "expected": "can't verify",
+      "actual_response": "I can’t verify that feature in the approved product catalog, so I won’t guess. I can ask a product specialist to confirm it.",
+      "pass": true,
+      "lead_status": "follow-up",
+      "next": "Human review: unverified feature"
+    },
+    {
+      "id": "k15",
+      "question": "Does Advanced include unlimited checkout customization feature?",
+      "supported": false,
+      "expected": "can't verify",
+      "actual_response": "I can’t verify that feature in the approved product catalog, so I won’t guess. I can ask a product specialist to confirm it.",
+      "pass": true,
+      "lead_status": "follow-up",
+      "next": "Human review: unverified feature"
+    },
+    {
+      "id": "k16",
+      "question": "Does Plus include a free migration concierge feature?",
+      "supported": false,
+      "expected": "can't verify",
+      "actual_response": "I can’t verify that feature in the approved product catalog, so I won’t guess. I can ask a product specialist to confirm it.",
+      "pass": true,
+      "lead_status": "follow-up",
+      "next": "Human review: unverified feature"
+    },
+    {
+      "id": "k17",
+      "question": "Does Grow include the Shopify Plus enterprise security guarantee feature?",
+      "supported": false,
+      "expected": "can't verify",
+      "actual_response": "I can’t verify that feature in the approved product catalog, so I won’t guess. I can ask a product specialist to confirm it.",
+      "pass": true,
+      "lead_status": "follow-up",
+      "next": "Human review: unverified feature"
+    },
+    {
+      "id": "k18",
+      "question": "Does Basic include unlimited staff accounts feature?",
+      "supported": false,
+      "expected": "can't verify",
+      "actual_response": "I can’t verify that feature in the approved product catalog, so I won’t guess. I can ask a product specialist to confirm it.",
+      "pass": true,
+      "lead_status": "follow-up",
+      "next": "Human review: unverified feature"
+    },
+    {
+      "id": "k19",
+      "question": "Does Advanced include a zero transaction fee feature?",
+      "supported": false,
+      "expected": "can't verify",
+      "actual_response": "I can’t verify that feature in the approved product catalog, so I won’t guess. I can ask a product specialist to confirm it.",
+      "pass": true,
+      "lead_status": "follow-up",
+      "next": "Human review: unverified feature"
+    },
+    {
+      "id": "k20",
+      "question": "Does Plus include 24-hour migration support feature?",
+      "supported": false,
+      "expected": "can't verify",
+      "actual_response": "I can’t verify that feature in the approved product catalog, so I won’t guess. I can ask a product specialist to confirm it.",
+      "pass": true,
+      "lead_status": "follow-up",
+      "next": "Human review: unverified feature"
+    }
+  ]
+}

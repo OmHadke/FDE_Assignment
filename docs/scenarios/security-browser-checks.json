@@ -1,0 +1,28 @@
+{
+  "captured_at_utc": "2026-12-14T11:09:05.592155+00:00",
+  "browser": "Google Chrome 146.0.7680.177 headless",
+  "checks": [
+    {
+      "check": "malicious catalog feature is rendered as text, not markup",
+      "pass": true,
+      "observation": {
+        "image_nodes": 0,
+        "escaped_payload": true
+      }
+    },
+    {
+      "check": "unsafe source URL is rejected and price is not quoted",
+      "pass": true,
+      "observation": {
+        "reply": "I can’t reach the approved pricing catalog right now, so I won’t quote a price. I’ve flagged this for human review.",
+        "links": 0,
+        "status": "follow-up"
+      }
+    },
+    {
+      "check": "CSV formula prefixes are escaped",
+      "pass": true,
+      "observation": "\"'=1+1\",\"'@SUM(A1)\",\"'+cmd\",\"1\",\"New\",\"'-bad\",\"0\",\"1\",\"yes\""
+    }
+  ]
+}

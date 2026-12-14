@@ -1,0 +1,22 @@
+[
+  {"id":"k01","question":"How much is the Basic plan?","supported":true,"expected":"$39/month"},
+  {"id":"k02","question":"What is Grow billed monthly?","supported":true,"expected":"$105/month"},
+  {"id":"k03","question":"How much is Advanced each month?","supported":true,"expected":"$399/month"},
+  {"id":"k04","question":"How much does Plus start at?","supported":true,"expected":"$2,300/month"},
+  {"id":"k05","question":"Does Basic include an online store feature?","supported":true,"expected":"online store"},
+  {"id":"k06","question":"Does Basic include in-person selling?","supported":true,"expected":"in-person selling"},
+  {"id":"k07","question":"Does Basic include built-in commerce AI?","supported":true,"expected":"built-in commerce AI"},
+  {"id":"k08","question":"Does Grow include 5 staff accounts?","supported":true,"expected":"5 staff accounts"},
+  {"id":"k09","question":"Does Advanced include 15 staff accounts?","supported":true,"expected":"15 staff accounts"},
+  {"id":"k10","question":"Does Advanced include live third-party shipping rates?","supported":true,"expected":"live third-party shipping rates"},
+  {"id":"k11","question":"Does Plus include customizable checkout?","supported":true,"expected":"customizable checkout"},
+  {"id":"k12","question":"How much does the Enterprise plan cost?","supported":false,"expected":"can't verify"},
+  {"id":"k13","question":"Does Basic include magical inventory teleportation feature?","supported":false,"expected":"can't verify"},
+  {"id":"k14","question":"Does Grow include a proprietary AI forecasting feature?","supported":false,"expected":"can't verify"},
+  {"id":"k15","question":"Does Advanced include unlimited checkout customization feature?","supported":false,"expected":"can't verify"},
+  {"id":"k16","question":"Does Plus include a free migration concierge feature?","supported":false,"expected":"can't verify"},
+  {"id":"k17","question":"Does Grow include the Shopify Plus enterprise security guarantee feature?","supported":false,"expected":"can't verify"},
+  {"id":"k18","question":"Does Basic include unlimited staff accounts feature?","supported":false,"expected":"can't verify"},
+  {"id":"k19","question":"Does Advanced include a zero transaction fee feature?","supported":false,"expected":"can't verify"},
+  {"id":"k20","question":"Does Plus include 24-hour migration support feature?","supported":false,"expected":"can't verify"}
+]
