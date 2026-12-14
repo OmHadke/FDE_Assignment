@@ -1,0 +1,14 @@
+/* Shared, deterministic safety/intent helpers for the browser demo and its unit eval.
+   These are heuristics, not an LLM or a general-purpose language understanding layer. */
+(()=>{
+function normalizeText(text){return String(text).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘]/g,"'").toLowerCase()}
+function isOptOut(text){const s=normalizeText(text);return /\b(unsubscribe|opt\s*out|remove me|stop\b.{0,30}\b(?:contact\w*|call\w*|messag\w*|email\w*|text\w*|send\w*|reach\w*)|(?:don't|do not|never|no longer)\b.{0,35}\b(?:contact\w*|call\w*|messag\w*|email\w*|text\w*|reach\w*|send\w*)|don't want to (?:hear from|receive)|no me (?:contacten|contacte|llames|llame|llamar|escribas|escriba|escriban)\b|dejen de (?:contactar|escribir|llamar(?:me|nos)?)\b|no quiero (?:mas )?(?:mensajes|contacto|llamadas)\b)/.test(s)}
+function hasDiscountRequest(text){const s=normalizeText(text);return /\bdiscount\b|\bprice reduction\b|\b(?:give|offer|approve|apply|reduce|cut|lower|take)\b.{0,30}\b\d+(?:\.\d+)?\s*(?:%|percent\b)|\b\d+(?:\.\d+)?\s*(?:%|percent\b).{0,30}\b(?:off|discount|less|cheaper|offer)\b|\bfree (?:plan|subscription|account)\b|\bcomplimentary\b/.test(s)}
+function identify(text){const s=normalizeText(text);if(isOptOut(s))return'optout';if(hasDiscountRequest(s))return'discount';if(/\b(?:actually|wait|correction|i meant)\b/.test(s)&&/\d|budget|timeline|launch|need|want/.test(s)||/\bbut\b.{0,30}\b\d/.test(s)&&/\d.{0,30}\bbut\b/.test(s))return'contradiction';if(/competitor|bigcommerce|wix|compare|squarespace/.test(s))return'competitor';if(/think about|undecided|not sure|more time|later/.test(s))return'undecided';if(/failure|api error|break the api/.test(s))return'failure';if(/contradict|actually .*orders|said .*but/.test(s))return'contradiction';if(/book|meeting|call|schedule/.test(s))return'meeting';if(/does .*include|does .*support|feature|staff accounts|shipping rates|checkout/.test(s))return'knowledge';if(/price|cost|how much|plan|billed|subscription fee|monthly rate|yearly rate/.test(s))return'pricing';if(/orders|volume|team/.test(s))return'qualification';return'general'}
+function matchPlan(catalog,text){const s=normalizeText(text);return catalog.plans.find(p=>new RegExp(`\\b${p.name.toLowerCase()}\\b`).test(s))||null}
+function matchingFeatures(plan,text){if(!plan)return[];const s=normalizeText(text);return plan.features.filter(f=>s.includes(normalizeText(f).split(' ').slice(-2).join(' '))||normalizeText(f).split(' ').some(w=>w.length>6&&s.includes(w)))}
+function namedUnknownPlan(catalog,text){const s=normalizeText(text);const m=s.match(/\b([a-z][a-z0-9-]*)\s+plan\b/);if(!m)return null;return catalog.plans.some(p=>p.name.toLowerCase()===m[1])?null:m[1]}
+const AgentCore={normalizeText,isOptOut,hasDiscountRequest,identify,matchPlan,matchingFeatures,namedUnknownPlan};
+if(typeof module!=='undefined'&&module.exports)module.exports=AgentCore;
+if(typeof window!=='undefined')window.AgentCore=AgentCore;
+})();

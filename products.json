@@ -1,0 +1,62 @@
+{
+  "source": "Shopify public US plan pricing",
+  "source_url": "https://www.shopify.com/pricing",
+  "region": "United States",
+  "currency": "USD",
+  "as_of": "2026-12-14",
+  "plans": [
+    {
+      "name": "Basic",
+      "monthly": 39,
+      "yearly_monthly_equivalent": 29,
+      "staff_accounts": null,
+      "features": [
+        "online store",
+        "in-person selling",
+        "built-in commerce AI"
+      ]
+    },
+    {
+      "name": "Grow",
+      "monthly": 105,
+      "yearly_monthly_equivalent": 79,
+      "staff_accounts": 5,
+      "features": [
+        "online store",
+        "in-person selling",
+        "built-in commerce AI",
+        "up to 5 staff accounts"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "monthly": 399,
+      "yearly_monthly_equivalent": 299,
+      "staff_accounts": 15,
+      "features": [
+        "online store",
+        "in-person selling",
+        "built-in commerce AI",
+        "up to 15 staff accounts",
+        "live third-party shipping rates"
+      ]
+    },
+    {
+      "name": "Plus",
+      "monthly_from": 2300,
+      "yearly_monthly_equivalent": null,
+      "staff_accounts": null,
+      "features": [
+        "online store",
+        "in-person selling",
+        "built-in commerce AI",
+        "customizable checkout"
+      ],
+      "term": "on a 3-year term"
+    }
+  ],
+  "policies": {
+    "discount_authority": "No agent discount authority. Route every discount request to human approval.",
+    "pricing_caveat": "Prices are US public reference rates. Taxes, promotions, payment fees, eligibility, and region can change the total. Verify current rates at the official source."
+  }
+}
