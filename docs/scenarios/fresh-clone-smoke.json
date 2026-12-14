@@ -1,0 +1,25 @@
+{
+  "method": "git clone local repository into /tmp/northstar-clean; follow README static-server command; load the clone in headless Chrome 146",
+  "clone_head": "c1ffc49",
+  "commands": [
+    "git clone --quiet /home/omhadke/Documents/WebDev/z/A1 /tmp/northstar-clean",
+    "cd /tmp/northstar-clean && node --check app.js && node --check agent-core.js && python3 -m json.tool products.json",
+    "python3 -m http.server 8766 --bind 127.0.0.1 --directory /tmp/northstar-clean",
+    "google-chrome --headless --no-sandbox --disable-gpu --remote-debugging-port=9223 --user-data-dir=/tmp/northstar-clean-chrome http://127.0.0.1:8766/index.html"
+  ],
+  "observed": {
+    "fresh_clone_checks": "PASS",
+    "document_title": "Northstar · Sales intelligence",
+    "app_initialized": true,
+    "product_price_response_contains_105_usd_monthly": true,
+    "product_source_name_rendered": true,
+    "priority_rows_rendered": 4,
+    "http_statuses": {
+      "index.html": 200,
+      "app.js": 200,
+      "styles.css": 200,
+      "products.json": 200
+    }
+  },
+  "limits": "Local static-clone smoke only. No public deployment, health endpoint, external integration, authentication, or persistent server database was tested."
+}

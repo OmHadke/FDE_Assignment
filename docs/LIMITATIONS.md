@@ -11,7 +11,7 @@
 - Report and evaluation pages remain sample dashboards. The app now labels the evaluation figures as illustrative and does not claim a passing suite, but the sample numerical values remain in the preview. The downloadable brief is a static example; no scheduled report or delivery exists.
 - The interaction itself still uses keyword rules and canned content. The opt-out and discount checks try to fail safe for recognized phrases, but are limited heuristics, not a semantic safety classifier. They are not adequate for production without server-side enforcement, human review, and broad tested language coverage.
 - No production model is configured, so no model-specific hallucination rate, cost, latency, or cross-model benchmark can be reported.
-- No public deployment URL, health check, persistence service, or commit history exists in this workspace.
+- No public deployment URL, health check, or persistence service exists. The workspace now has two local audit commits, but no remote is configured.
 
 ## Before a real evaluation deployment
 

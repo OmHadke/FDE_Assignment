@@ -9,6 +9,7 @@ All customer records and messages are synthetic. These traces came from the actu
 - [`final-journey-traces.json`](final-journey-traces.json) — lead form through local qualification, price response, objection, meeting request, report inspection, restart, failure simulation, and opt-out persistence.
 - [`knowledge-20-results.json`](knowledge-20-results.json) — 20 current product fact and unknown-feature questions.
 - [`security-browser-checks.json`](security-browser-checks.json) — catalog HTML injection, unsafe link, and CSV formula checks.
+- [`fresh-clone-smoke.json`](fresh-clone-smoke.json) — fresh local clone loaded through the README server instructions in Chrome.
 
 ## Required assignment scenarios
 
@@ -35,3 +36,5 @@ All customer records and messages are synthetic. These traces came from the actu
 The audit used `python3 -m http.server 8765 --bind 127.0.0.1`, Google Chrome 146 headless with `--remote-debugging-port=9222`, and short-lived Python CDP scripts in `/tmp` using the environment's `websockets` package. Chrome DevTools and a loopback server required elevated local-network permission in this environment. The app itself has no test/runtime dependencies. The original runner is intentionally not presented as a production CI suite.
 
 Final clean reload observation: title `Northstar · Sales intelligence`, shared `AgentCore` loaded, app initialization function present, eight synthetic lead rows rendered, and zero JavaScript exceptions captured. Static server logs returned HTTP 200 for `index.html`, `styles.css`, `agent-core.js`, `app.js`, and `products.json`.
+
+Fresh-clone check: commit `c1ffc49` cloned into `/tmp/northstar-clean`; Node syntax/catalog checks passed; Chrome loaded the clone and returned the catalog-backed Grow price. This does not verify a public deployment or health endpoint.
